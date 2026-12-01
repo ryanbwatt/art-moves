@@ -671,3 +671,16 @@ Perplexity Computer is an assistant that does the work instead of describing it.
 | Phones | One sale card per row, picture on the left, at 820px and below |
 | 404 | `404.html` for any path that does not exist, instead of the home page. `/000` now returns 404 |
 | Small fixes | The home hero image loads first (`fetchpriority="high"`) instead of lazily. The fourth stat is now the number sold above estimate instead of the number of categories. `favicon.svg` skips the visit-logging function |
+
+## Session 16: Issue 3 catch-up draft (30 Nov 2026)
+
+| Change | Detail |
+|---|---|
+| Why | The Sunday run did not fire on 22 or 29 November; the schedule shows no run, skip or error for either date. This issue covers 16 to 29 November in one draft |
+| Data | 36 new rows in `src/data/sales.json` (fine art 26, watches 4, jewelry 2, cars 3, design 1, fashion 1). `validate.py` passes: 83 rows, 0 failing |
+| Issue | `src/issues/003.md`, "Big prices, thin rooms", status draft. Lead: the van Gogh Châtaigniers en fleurs |
+| Buyers | Two named from credited reporting: William Acquavella (NYT via Reuters) and Gary Nader (Artnet). The rest are anonymous with what is on the record |
+| Images | One added: Kandinsky, Betonte Ecken, public domain via Wikimedia Commons. Christie's image server timed out; Commons copies of the van Gogh and Cézanne came from sothebys.com and were skipped |
+| Not done | Re-check of anonymous buyers in Issues 1 and 2 |
+| Built | `site/003.html`, `email/003.html`, `email/003.txt`. Nothing sent |
+| Credits | Check the usage page for this session's credit use |
