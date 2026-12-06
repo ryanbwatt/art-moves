@@ -671,3 +671,34 @@ Perplexity Computer is an assistant that does the work instead of describing it.
 | Phones | One sale card per row, picture on the left, at 820px and below |
 | 404 | `404.html` for any path that does not exist, instead of the home page. `/000` now returns 404 |
 | Small fixes | The home hero image loads first (`fetchpriority="high"`) instead of lazily. The fourth stat is now the number sold above estimate instead of the number of categories. `favicon.svg` skips the visit-logging function |
+
+## Session 17: Sunday run, Issue 3 built from main (6 Dec 2026)
+
+The scheduled automation ran at 9:00 AM ET. Nobody was in the conversation.
+
+| Step | Result |
+|---|---|
+| Set up | Cloned the repo and read the README, about page, schema, Issue 2 and the dataset. An earlier Issue 3 draft (PR #26, covering 16 to 29 November) was still open, so this run did not stack on it. It built from `main` on branch `issue/003-20261206` and covers everything since Issue 2 |
+| Window | 15 November to 5 December 2026, plus one Heritage sale from 20 November |
+| Carried over | 28 of the 36 rows in PR #26, after every source URL was opened again in this run. Sources that would not open (blocked pages) were dropped from the rows. Eight rows were cut to stay near the 40-row cap |
+| New research | Christie's, Phillips and Sotheby's results for 1 to 5 December, Bring a Trailer, Heritage. Eleven new rows: 4 watches at Phillips, 2 at Christie's, 1 fine art and 2 design at Sotheby's Paris, 1 design at Christie's London, 1 car, 1 memorabilia |
+| Recheck of earlier anonymous rows | Searched again for the buyers of the larger anonymous lots in Issues 1 and 2. None newly named. This was a spot check of the largest lots, not every row |
+| Scripts | `fx.py`, `validate.py` (86 rows, 0 failing), `build.py` (`site/003.html`, home page leads with Issue 3) and `newsletter.py` (`email/003.html`, `email/003.txt`). Nothing sent |
+
+**Decisions:**
+
+- Not stacked on PR #26: one new issue covers the whole gap and the pull request says it replaces #26.
+- Left out a Sotheby's Paris bookcase row because the only source listed the same price as another lot and the two could not be told apart.
+- Kept the Heritage Carl Barks sale at low confidence because its page does not say whether $400,000 includes the buyer's premium.
+- Left out a Koenigsegg buyer username. It is a site handle, not a reported name.
+
+**Failures and limits:**
+
+- Sotheby's pages hide prices, so Paris rows rest on trade press. Findartinfo and EFE agree on the Picabia price but one other outlet reported a lower figure, likely the hammer, which could not be opened.
+- Several pages (Artnet, Reuters, NYT, Heritage) first returned blocked responses to a plain fetch and were read through the fetch tool instead.
+- Only the Kandinsky has an image. No openly licensed image was confirmed for the new rows.
+- Sotheby's Paris 2 December jewels results and Christie's London 1 December jewels results could not be confirmed, so no row.
+
+**Computer on its own vs. Ryan:** all of it, including the merge decision under the step 9 rules.
+
+**Elapsed time:** not measured reliably; the thread timestamps have it. **Cost:** check the usage page for this thread.
