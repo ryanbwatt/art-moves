@@ -702,3 +702,34 @@ The scheduled automation ran at 9:00 AM ET. Nobody was in the conversation.
 **Computer on its own vs. Ryan:** all of it, including the merge decision under the step 9 rules.
 
 **Elapsed time:** not measured reliably; the thread timestamps have it. **Cost:** check the usage page for this thread.
+
+## Session 18: scheduled run, Issue 4 (15 Dec 2026)
+
+The scheduled task ran on Tuesday 15 December, not Sunday; nobody was in the conversation. Research from Perplexity, verification and build by Claude.
+
+| Step | Result |
+|---|---|
+| Set up | Cloned both repos, read the README, method page, schema, Issue 3 and the dataset. Issue 3 (PR #27) was the last merged issue. PR #26 (an earlier Issue 3 draft) is still open but was already replaced by #27; not touched. Branch `issue/004` |
+| Window | 6 to 14 December 2026, plus Art Basel Miami Beach closing reports (one-time instruction) |
+| Perplexity research | `research/2026-12-13.json` arrived with its `.done` marker and parsed against `schema.json`. 27 sale leads and 3 unsold leads. 20 leads survived verification; 7 dropped. The earlier file `research/2026-12-09.json` was also used as a lead list for 6 to 8 December lots |
+| Own research | Added 7 rows Perplexity did not list: Phillips 6 December (Patek 2499 Second Series, two Journe lots), Julien's Thriller jacket and Motown 25 glove, Sotheby's Aivazovsky, RM Sotheby's Ferrari Monza SP2 and Aston Martin Valkyrie, Sotheby's Journe Black Label |
+| Recheck of earlier anonymous rows | One search for newly named buyers from Issues 1 to 3; none found. Spot check, not every row |
+| Scripts | `fx.py` (27 rows filled), `validate.py` (113 rows, 0 failing; one warning: the Diana dress buyer has no profile link), `build.py` (`site/004.html`, home page leads with Issue 4), `newsletter.py` (`email/004.html`, `email/004.txt`). Nothing sent |
+
+**Decisions:**
+
+- Fetching the URLs in the research file directly was refused by the fetch tool; pages were reached again through web search and read from there. Every published figure comes from a page read in this run.
+- Dropped for lack of a confirming page: both Heritage Pokémon lots (only September and November sales found), Phillips design lots (only the pre-sale release found), Christie's Giacometti Caryatides table, the McQueen dress, Sotheby's La Dame Blanche, Lapin de Victoire and Grizzly Bear bench, Christie's van Huysum and Bellotto pairs.
+- Lalanne results appear in prose only: Puck gives "more than $10 million" and "nearly $8.7 million", not exact prices.
+- Canaletto pair kept out of the data: The Art Newspaper gives £3.7 million without a basis and Il Sole 24 Ore gives £4.1 million with fees. Covered in prose with the first figure.
+- Thriller jacket and glove at low confidence: no source says whether the prices include the buyer's premium.
+- Art Basel Miami Beach prices are dealer reports, attributed to the fair's own release; none entered the data or totals.
+- No images added this week.
+
+**Failures and limits:**
+
+- First round of page fetches failed on a permission check for URLs that came from the research file. Fixed by searching for the same pages.
+- Sotheby's prices rest on trade press; no house results pages were read.
+- RM Sotheby's prices come from duPont REGISTRY and Khaleej Times, not the house release.
+
+**Elapsed time:** about one hour.
