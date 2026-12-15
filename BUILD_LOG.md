@@ -711,8 +711,8 @@ The scheduled task ran on Tuesday 15 December, not Sunday; nobody was in the con
 |---|---|
 | Set up | Cloned both repos, read the README, method page, schema, Issue 3 and the dataset. Issue 3 (PR #27) was the last merged issue. PR #26 (an earlier Issue 3 draft) is still open but was already replaced by #27; not touched. Branch `issue/004` |
 | Window | 6 to 14 December 2026, plus Art Basel Miami Beach closing reports (one-time instruction) |
-| Perplexity research | `research/2026-12-13.json` arrived with its `.done` marker and parsed against `schema.json`. 27 sale leads and 3 unsold leads. 20 leads survived verification; 7 dropped. The earlier file `research/2026-12-09.json` was also used as a lead list for 6 to 8 December lots |
-| Own research | Added 7 rows Perplexity did not list: Phillips 6 December (Patek 2499 Second Series, two Journe lots), Julien's Thriller jacket and Motown 25 glove, Sotheby's Aivazovsky, RM Sotheby's Ferrari Monza SP2 and Aston Martin Valkyrie, Sotheby's Journe Black Label |
+| Perplexity research | `research/2026-12-13.json` arrived with its `.done` marker and parsed against `schema.json`. 27 sale leads and 3 unsold leads. 18 sale leads became rows; 9 did not (3 of those are covered in prose with their source). The earlier file `research/2026-12-09.json` was also used as a lead list for 6 to 8 December lots |
+| Own research | Added 9 rows Perplexity did not list: Phillips 6 December (Patek 2499 Second Series, two Journe lots), Julien's Thriller jacket and Motown 25 glove, Sotheby's Aivazovsky, RM Sotheby's Ferrari Monza SP2 and Aston Martin Valkyrie, Sotheby's Journe Black Label |
 | Recheck of earlier anonymous rows | One search for newly named buyers from Issues 1 to 3; none found. Spot check, not every row |
 | Scripts | `fx.py` (27 rows filled), `validate.py` (113 rows, 0 failing; one warning: the Diana dress buyer has no profile link), `build.py` (`site/004.html`, home page leads with Issue 4), `newsletter.py` (`email/004.html`, `email/004.txt`). Nothing sent |
 
