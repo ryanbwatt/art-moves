@@ -4,7 +4,7 @@ A free weekly brief on notable auction sales in art and luxury: who bought, what
 
 It is written for readers who know finance and are new to the art market.
 
-How it is made, since Issue 4: Perplexity researches the week's sales into a separate research repo, `ryanbwatt/art-moves-research` (private for now). Claude checks those leads against pages it opens itself, adds rows and drafts the issue. `scripts/validate.py` checks every row and must pass before a pull request. Ryan edits and approves each issue by merging its pull request. Issues 2 and 3 were researched, drafted and merged by a Perplexity automation; see Weekly run below.
+How it is made: Perplexity researches the week's sales into a separate public research repo, [`ryanbwatt/art-moves-research`](https://github.com/ryanbwatt/art-moves-research). Claude checks those leads against pages it opens itself, adds rows and drafts the issue. `scripts/validate.py` checks every row, and the weekly run merges its own issue pull request only when validation and the other checks pass (see Weekly run below). I set the rules, the sources and the checks; every other change is merged by me.
 
 Figures are reported as the cited sources published them. They are not guaranteed to be accurate.
 
