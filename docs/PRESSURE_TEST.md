@@ -32,7 +32,7 @@ Call: **change it, do not kill it.** The build is ahead of the proof. Two sessio
 |---|---|
 | "Who reads it, and what did they say?" | No one has, on the record |
 | "How do you know the numbers are right?" | 34 rows: 22 house-sourced, 12 press-sourced; 21 high confidence, 11 medium, 2 low. Sotheby's prices cannot be read directly. The editor's spot-check of the seven featured sales is not recorded |
-| "You say art is a poor investment, then ask if a peer is a buy" | The thesis and the hook pull in opposite directions. `PRINCIPLES.md` answers it; the editor needs the answer in his own words |
+| "You say art is a poor investment, then ask if a peer is a buy" | The thesis and the hook pull in opposite directions. `docs/PRINCIPLES.md` answers it; the editor needs the answer in his own words |
 | "The scheduled run has never run" | First run is Sunday 15 Nov |
 | "It is a wall of text with one picture" | 1 of 34 sales has an image; 2 of 34 buyers are named |
 | "You work for a gallery and recommend things to buy" | Disclosure is generic; no rule yet on gallery artists |

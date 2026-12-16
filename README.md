@@ -1,6 +1,12 @@
 # Art Moves
 
-A free weekly brief on where serious money moves in the art and luxury markets.
+A free weekly brief on notable auction sales in art and luxury: who bought, what they paid, and what the sale says about how wealthy families hold capital. Live at https://art-moves.pages.dev/.
+
+It is written for readers who know finance and are new to the art market.
+
+How it is made, since Issue 4: Perplexity researches the week's sales into a separate research repo, `ryanbwatt/art-moves-research` (private for now). Claude checks those leads against pages it opens itself, adds rows and drafts the issue. `scripts/validate.py` checks every row and must pass before a pull request. Ryan edits and approves each issue by merging its pull request. Issues 2 and 3 were researched, drafted and merged by a Perplexity automation; see Weekly run below.
+
+Figures are reported as the cited sources published them. They are not guaranteed to be accurate.
 
 | Path | What it is |
 |---|---|
@@ -10,14 +16,15 @@ A free weekly brief on where serious money moves in the art and luxury markets.
 | `src/assets/` | Stylesheet and images. Images may be found through web search; each records its credit and source page on the sale, and none are taken from sothebys.com. `image.kind` is `photo` or `illustration`; an illustration is AI-generated, used only when no photo of the lot can be found, and its credit must say so |
 | `scripts/fx.py` | Fills USD conversions from ECB reference rates |
 | `scripts/validate.py` | Checks every row; must pass before a pull request |
+| `scripts/test_validate.py` | Tests that `validate.py` rejects known-bad rows. Run `python3 scripts/test_validate.py` |
 | `src/config.json` | Site address, the sign-up form's target, and the email footer. The sign-up form shows only while `subscribe.action` is filled in; it posts to Buttondown |
 | `scripts/build.py` | Renders everything into `site/` |
 | `scripts/newsletter.py` | Drafts the Sunday email for an issue into `email/` as HTML and plain text. Drafts only; the editor sends |
 | `email/` | Email drafts. Not published |
 | `site/` | The published site. Generated; do not edit by hand |
 | `functions/`, `analytics/` | Visit logging. Not part of the build; see Visit logging below |
-| `PRINCIPLES.md` | Guiding principles: the question each issue answers, read-through to peer artists, verdicts, reader questions. Includes a proposed build that is not started |
-| `PRESSURE_TEST.md` | Audit of the project and the open questions for the editor |
+| `docs/PRINCIPLES.md` | Guiding principles: the question each issue answers, read-through to peer artists, verdicts, reader questions. Includes a proposed build that is not started |
+| `docs/PRESSURE_TEST.md` | Audit of the project and the open questions for the editor |
 | `ACCURACY.md` | Re-check of Issue 1 against its sources, and what the auction houses' sites allow |
 | `BUILD_LOG.md` | Running record of the build |
 | `WEEKLY_RUN.md` | Copy of the instructions the Sunday automation follows |
