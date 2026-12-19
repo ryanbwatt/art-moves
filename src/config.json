@@ -9,7 +9,7 @@
     }
   },
   "email": {
-    "unsubscribe": "",
+    "unsubscribe": "{{ unsubscribe_url }}",
     "postal_address": ""
   }
 }
