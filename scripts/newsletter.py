@@ -77,7 +77,8 @@ def content(meta, rows, picks, cfg):
             "about": [f"Art Moves. {TAGLINE} Every Sunday.",
                       "Reply to this email and tell me what was useful and what was not. I read every reply.",
                       "The editor works part-time with a commercial art gallery. Art Moves has no advertisers or sponsors, and nothing here is investment advice.",
-                      cfg["email"].get("unsubscribe", ""), cfg["email"].get("postal_address", "")]}
+                      cfg["email"].get("postal_address", "")],
+            "unsubscribe": cfg["email"].get("unsubscribe", "")}
 
 # ---------- plain text ----------
 
@@ -94,6 +95,7 @@ def as_text(c):
             elif it[0] == "buyer": out += [f"- {it[1]}: {it[3]}. {it[4]}", ""]
     out += ["READ THE FULL ISSUE", "", "Every sale, every source, and what the numbers mean:", c["url"], "", "ABOUT ART MOVES", ""]
     out += [a + "\n" for a in c["about"] if a]
+    if c["unsubscribe"]: out += [f"Unsubscribe: {c['unsubscribe']}\n"]
     return "\n".join(out).rstrip() + "\n"
 
 # ---------- HTML ----------
@@ -123,6 +125,8 @@ def as_html(c):
         b.append("</td></tr>")
     plus = f'<p style="margin:0 0 18px;{SANS};font-size:18px;line-height:1.45;color:#111111">Plus, {esc(c["plus"])}.</p>' if c["plus"] else ""
     about = "".join(f'<p style="margin:0 0 10px;{DIM}">{esc(a)}</p>' for a in c["about"] if a)
+    if c["unsubscribe"]:
+        about += f'<p style="margin:0 0 10px;{DIM}"><a href="{esc(c["unsubscribe"])}" style="color:#6a6a6a;text-decoration:underline">Unsubscribe</a></p>'
     return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             f'<title>{esc(c["subject"])}</title></head><body style="margin:0;padding:0;background:#ffffff">'
             f'<div style="display:none;max-height:0;overflow:hidden;opacity:0">{esc("Plus, " + c["plus"] + "." if c["plus"] else c["meta"])}</div>'
@@ -151,6 +155,7 @@ def main():
     print(f"length: {words} words, about {max(1, round(words / WPM))} minute(s) to read")
     for k in ("email_plus", "email_desk", "email_number", "email_term"):
         if not meta.get(k): print(f"WARN no {k} in the issue front matter; using the fallback")
+    if not cfg["email"].get("unsubscribe"): print("NOTE no unsubscribe link in src/config.json; one is required before sending to a list")
     if not cfg["email"].get("postal_address"): print("NOTE no postal address in src/config.json; one is required before sending to a list")
     if words > 3 * WPM: print("WARN over a three-minute read; cut something")
 

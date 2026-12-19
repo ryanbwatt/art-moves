@@ -1,4 +1,6 @@
-# Weekly run
+# Weekly run (retired)
+
+**Retired.** This automation drafted and merged Issues 2 and 3. Since Issue 4 the weekly run is two scheduled tasks, Perplexity research and Claude verification; see Weekly run in `README.md`. The rules below on sourcing, buyers, images and voice still apply.
 
 A copy of the instructions saved in the Perplexity Computer automation "Art Moves weekly issue", as of 15 Nov 2026. The automation runs on Sundays at 9:00 AM Eastern, in a fresh session. It opens a pull request for the new issue and merges it itself when the checks in step 9 pass, which publishes the issue. It does not send the email.
 
