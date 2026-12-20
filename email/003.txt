@@ -53,4 +53,6 @@ Reply to this email and tell me what was useful and what was not. I read every r
 
 The editor works part-time with a commercial art gallery. Art Moves has no advertisers or sponsors, and nothing here is investment advice.
 
+2031 West 36th Avenue, Vancouver, BC V6M 1L1, Canada
+
 Unsubscribe: {{ unsubscribe_url }}
