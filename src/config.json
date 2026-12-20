@@ -10,6 +10,6 @@
   },
   "email": {
     "unsubscribe": "{{ unsubscribe_url }}",
-    "postal_address": ""
+    "postal_address": "2031 West 36th Avenue, Vancouver, BC V6M 1L1, Canada"
   }
 }
