@@ -733,3 +733,32 @@ The scheduled task ran on Tuesday 15 December, not Sunday; nobody was in the con
 - RM Sotheby's prices come from duPont REGISTRY and Khaleej Times, not the house release.
 
 **Elapsed time:** about one hour.
+
+## Session 19: scheduled run, Issue 5 (20 Dec 2026)
+
+The scheduled task ran on Sunday 20 December at 8:37 AM ET; nobody was in the conversation. Verification, research and build by Claude.
+
+| Step | Result |
+|---|---|
+| Set up | Both repos reachable. Read the README, method page, schema, Issue 4 and the dataset. No issue pull request open. Branch `issue/005` |
+| Window | 15 to 19 December 2026, plus Heritage's 11 to 12 December trading card sale, whose results came out on 15 December after Issue 4 was drafted |
+| Perplexity research | Missing: no `research/2026-12-20.done` in `ryanbwatt/art-moves-research` at run time. The newest marker is `research/2026-12-13.done`, already used for Issue 4. 0 leads received, 0 verified, 0 dropped |
+| Own research | Full research by Claude. Searched results across Christie's, Sotheby's, Phillips, Bonhams, Heritage, Goldin, Fanatics, Koller, Artcurial, Dorotheum, watches, jewelry, cars and handbags. Four rows, all from Heritage's Trading Card Games Signature Auction, confirmed against Heritage's release plus Sports Illustrated, Boing Boing, Artdaily or ICv2 |
+| Recheck of earlier anonymous rows | One search for newly named buyers of the Turner and Metsys from Issue 4 and the larger lots in Issues 2 and 3; none found. Spot check, not every row |
+| Scripts | `fx.py` (4 rows filled), `validate.py` (117 rows, 0 failing; the existing warning on the Diana dress buyer link), `build.py` (`site/005.html`, home page leads with Issue 5), `newsletter.py` (`email/005.html`, `email/005.txt`). Nothing sent |
+
+**Decisions:**
+
+- Short issue: the week had no major fine art auctions that could be confirmed. Year-end totals from Sotheby's, Christie's, Phillips watches and Broad Arrow carry the market signal.
+- Heritage prices recorded as `with_premium` at medium confidence: the release says lots "charged to" or "realized" a price and does not state the basis. Noted on each row.
+- In prose only, not rows: Fanatics Pikamania Pikachu ($2.04 million) and Goldin Pop Culture Elite results (one trade site only); Koller's Monet pastel (no sale date or price basis on the pages read).
+- Left out: a Prerelease Raichu at $450,000 that only one trade site lists and that conflicts with Heritage's own ranking; a Heritage Jordan card whose auction was still open on the page read.
+- No images: no openly licensed image of the exact cards was found.
+
+**Failures and limits:**
+
+- Perplexity research file missing, as above.
+- Le Journal des Arts and franceinfo refused the fetch tool (robots.txt); Koller's December results page did not open. Paris and Zurich December results are therefore thin.
+- Heritage's release gives no estimates, so every row is `no_estimate`.
+
+**Elapsed time:** about 40 minutes.

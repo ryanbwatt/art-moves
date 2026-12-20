@@ -6509,5 +6509,186 @@
     "fx_date": "2026-12-07",
     "fx_source": "ECB reference rate via Frankfurter",
     "price_usd": 1536000
+  },
+  {
+    "issue": 5,
+    "house": "heritage",
+    "location": "Dallas",
+    "sale_name": "Heritage Auctions: Trading Card Games Signature Auction",
+    "category": "memorabilia",
+    "currency": "USD",
+    "price_basis": "with_premium",
+    "vs_estimate": "no_estimate",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "price_source": "house",
+    "id": "2026-12-11-heritage-pikachu-illustrator-psa-8",
+    "sale_date": "2026-12-11",
+    "maker": "Pokémon (CoroCoro Comics prize promo)",
+    "title": "1998 Japanese Pikachu Illustrator card, PSA NM-MT 8",
+    "year_made": "1998",
+    "price_with_premium": 1687500,
+    "estimate_note": "Heritage's release says the lot 'charged to' or 'realized' this price and does not state whether it includes the buyer's premium; no estimate was published in the sources.",
+    "featured": true,
+    "confidence": "medium",
+    "why_it_matters": "The top lot of a record $15.3 million card sale. A week earlier a lower-graded copy made $1.16 million at Goldin. Two grade points on a cardboard prize card are worth about half a million dollars: condition is the asset.",
+    "bidding_notes": "Heritage names no buyer.",
+    "sources": [
+      {
+        "url": "https://www.ha.com/heritage-auctions-press-releases-and-news/heritage-trading-card-games-auction-draws-all-time-high-of-15.32-million.s?releaseId=5609",
+        "publisher": "Heritage Auctions",
+        "type": "primary",
+        "accessed": "2026-12-20"
+      },
+      {
+        "url": "https://www.si.com/collectibles/4-million-art-academy-pikachu-leads-a-10-2-million-week-in-tcg-sales",
+        "publisher": "Sports Illustrated",
+        "type": "press",
+        "accessed": "2026-12-20"
+      },
+      {
+        "url": "https://boingboing.net/2026/12/15/pikachu-illustrator-heritage.html",
+        "publisher": "Boing Boing",
+        "type": "press",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "fx_rate_to_usd": 1.0,
+    "fx_date": "2026-12-11",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 1687500
+  },
+  {
+    "issue": 5,
+    "house": "heritage",
+    "location": "Dallas",
+    "sale_name": "Heritage Auctions: Trading Card Games Signature Auction",
+    "category": "memorabilia",
+    "currency": "USD",
+    "price_basis": "with_premium",
+    "vs_estimate": "no_estimate",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "price_source": "house",
+    "id": "2026-12-11-heritage-base-set-1st-edition-booster-box",
+    "sale_date": "2026-12-11",
+    "maker": "Pokémon (Wizards of the Coast)",
+    "title": "1999 Base Set 1st Edition sealed booster box",
+    "year_made": "1999",
+    "price_with_premium": 1375000,
+    "estimate_note": "Heritage's release says the lot 'charged to' or 'realized' this price and does not state whether it includes the buyer's premium; no estimate was published in the sources.",
+    "featured": true,
+    "confidence": "medium",
+    "record": "Auction record for a sealed Pokémon product, per Heritage",
+    "why_it_matters": "A sealed box of 1999 cards nearly doubled Heritage's own $750,000 record from September, 12 days after Goldin sold another for $1.17 million. Three records in three months on the same product is momentum, not discovery. Momentum reverses.",
+    "bidding_notes": "Heritage names no buyer.",
+    "sources": [
+      {
+        "url": "https://www.ha.com/heritage-auctions-press-releases-and-news/heritage-trading-card-games-auction-draws-all-time-high-of-15.32-million.s?releaseId=5609",
+        "publisher": "Heritage Auctions",
+        "type": "primary",
+        "accessed": "2026-12-20"
+      },
+      {
+        "url": "https://www.si.com/collectibles/4-million-art-academy-pikachu-leads-a-10-2-million-week-in-tcg-sales",
+        "publisher": "Sports Illustrated",
+        "type": "press",
+        "accessed": "2026-12-20"
+      },
+      {
+        "url": "https://artdaily.com/news/204150/Heritage-Trading-Card-Games-auction-draws-all-time-high-of--15-32-million",
+        "publisher": "Artdaily",
+        "type": "press",
+        "accessed": "2026-12-20"
+      },
+      {
+        "url": "https://icv2.com/articles/news/view/63988/rare-pokemon-tcg-magic-the-gathering-cards-sell-eye-popping-numbers",
+        "publisher": "ICv2",
+        "type": "press",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "fx_rate_to_usd": 1.0,
+    "fx_date": "2026-12-11",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 1375000
+  },
+  {
+    "issue": 5,
+    "house": "heritage",
+    "location": "Dallas",
+    "sale_name": "Heritage Auctions: Trading Card Games Signature Auction",
+    "category": "memorabilia",
+    "currency": "USD",
+    "price_basis": "with_premium",
+    "vs_estimate": "no_estimate",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "price_source": "house",
+    "id": "2026-12-11-heritage-neo-destiny-1st-edition-booster-box",
+    "sale_date": "2026-12-11",
+    "maker": "Pokémon (Wizards of the Coast)",
+    "title": "Neo Destiny 1st Edition sealed booster box",
+    "price_with_premium": 575000,
+    "estimate_note": "Heritage's release says the lot 'charged to' or 'realized' this price and does not state whether it includes the buyer's premium; no estimate was published in the sources. The sale ran 11 to 12 December; Heritage does not give the session for this lot.",
+    "featured": false,
+    "confidence": "medium",
+    "why_it_matters": "The third-highest lot in the sale. Collectors are now paying six figures for the later, less famous sets, the sign of a market moving down the quality ladder to find supply.",
+    "bidding_notes": "Heritage names no buyer.",
+    "sources": [
+      {
+        "url": "https://www.ha.com/heritage-auctions-press-releases-and-news/heritage-trading-card-games-auction-draws-all-time-high-of-15.32-million.s?releaseId=5609",
+        "publisher": "Heritage Auctions",
+        "type": "primary",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "fx_rate_to_usd": 1.0,
+    "fx_date": "2026-12-11",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 575000
+  },
+  {
+    "issue": 5,
+    "house": "heritage",
+    "location": "Dallas",
+    "sale_name": "Heritage Auctions: Trading Card Games Signature Auction",
+    "category": "memorabilia",
+    "currency": "USD",
+    "price_basis": "with_premium",
+    "vs_estimate": "no_estimate",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "price_source": "house",
+    "id": "2026-12-11-heritage-neo-revelation-1st-edition-booster-box",
+    "sale_date": "2026-12-11",
+    "maker": "Pokémon (Wizards of the Coast)",
+    "title": "Neo Revelation 1st Edition sealed booster box",
+    "price_with_premium": 525000,
+    "estimate_note": "Heritage's release says the lot 'charged to' or 'realized' this price and does not state whether it includes the buyer's premium; no estimate was published in the sources. The sale ran 11 to 12 December; Heritage does not give the session for this lot.",
+    "featured": false,
+    "confidence": "medium",
+    "why_it_matters": "Another sealed Neo-era box above half a million dollars in the same sale. Sealed product is a bet that nobody opens the rest.",
+    "bidding_notes": "Heritage names no buyer.",
+    "sources": [
+      {
+        "url": "https://www.ha.com/heritage-auctions-press-releases-and-news/heritage-trading-card-games-auction-draws-all-time-high-of-15.32-million.s?releaseId=5609",
+        "publisher": "Heritage Auctions",
+        "type": "primary",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "fx_rate_to_usd": 1.0,
+    "fx_date": "2026-12-11",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 525000
   }
 ]
