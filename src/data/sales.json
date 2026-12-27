@@ -6690,5 +6690,534 @@
     "fx_date": "2026-12-11",
     "fx_source": "ECB reference rate via Frankfurter",
     "price_usd": 525000
+  },
+  {
+    "issue": 6,
+    "id": "2026-12-18-heritage-jordan-ud-game-jersey-auto-14-23",
+    "sale_date": "2026-12-18",
+    "house": "heritage",
+    "location": "Dallas",
+    "sale_name": "Heritage Auctions: Winter Sports Card Auction",
+    "category": "memorabilia",
+    "maker": "Upper Deck",
+    "title": "Michael Jordan 1997-98 Game Jersey autographed patch card, numbered 14 of 23, PSA 5 / Auto 7",
+    "year_made": "1997",
+    "currency": "USD",
+    "price_with_premium": 5551000,
+    "price_basis": "with_premium",
+    "vs_estimate": "no_estimate",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "estimate_note": "Sports Illustrated gives $5,551,000; Reuters rounds to $5.55 million. Neither states the basis. PreGrade reported a pre-close bid of $4.45 million as $5.429 million with Heritage's 22% premium, which implies the final figure includes the premium. No estimate published in the sources.",
+    "bidding_notes": "Heritage named no buyer or seller in the sources read.",
+    "record": "Reuters calls it a record for a card of Jordan alone; the previous mark was a $4.25 million private sale. Sources disagree on which copy and when (April 2026 per Reuters, October 2025 per Sports Illustrated).",
+    "why_it_matters": "A worn-down copy, graded 5 out of 10, made $5.55 million. Scarcity, not condition, is setting the price: only 23 exist, and the last copy to change hands went for $4.25 million privately. Two big Jordan card sales in a year is now a pattern, not a fluke.",
+    "featured": true,
+    "price_source": "press",
+    "confidence": "medium",
+    "sources": [
+      {
+        "url": "https://www.cp24.com/news/sports/2026/12/19/iconic-1998-michael-jordan-patch-card-sells-for-record-us555m/",
+        "publisher": "CP24 (Reuters)",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://www.si.com/collectibles/a-massive-michael-jordan-sale-leads-weekly-top-5-sports-card-sales",
+        "publisher": "Sports Illustrated",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026",
+        "publisher": "PreGrade",
+        "type": "press",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "fx_rate_to_usd": 1.0,
+    "fx_date": "2026-12-18",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 5551000
+  },
+  {
+    "issue": 6,
+    "id": "2026-12-18-other-art-academy-pikamania-pikachu-psa-10",
+    "sale_date": "2026-12-18",
+    "house": "other",
+    "location": "Online",
+    "sale_name": "Fanatics Collect: December Premier Auction",
+    "category": "memorabilia",
+    "maker": "Pokémon (The Pokémon Company)",
+    "title": "2015 Japanese XY Promo Art Academy Pikamania Pikachu, PSA 10",
+    "year_made": "2015",
+    "currency": "USD",
+    "price_hammer": 1700000,
+    "price_with_premium": 2040000,
+    "price_basis": "with_premium",
+    "vs_estimate": "no_estimate",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "estimate_note": "PreGrade gives a $1.7 million winning bid plus Fanatics' 20% premium; Sports Illustrated gives the same $2,040,000 final price. No estimate published.",
+    "bidding_notes": "54 bids, per PreGrade. No buyer named.",
+    "why_it_matters": "More than four times its last sale of $449,775, after 54 bids. A card made from a fan art contest a decade ago now prices like a blue-chip painting. That is a market running on momentum.",
+    "featured": true,
+    "price_source": "press",
+    "confidence": "medium",
+    "sources": [
+      {
+        "url": "https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026",
+        "publisher": "PreGrade",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://www.si.com/collectibles/art-academy-cards-dominate-another-5-million-week-in-pokemon-sales",
+        "publisher": "Sports Illustrated",
+        "type": "press",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "fx_rate_to_usd": 1.0,
+    "fx_date": "2026-12-18",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 2040000
+  },
+  {
+    "issue": 6,
+    "id": "2026-12-18-other-art-academy-gourgeist-psa-10",
+    "sale_date": "2026-12-18",
+    "house": "other",
+    "location": "Online",
+    "sale_name": "Fanatics Collect: December Premier Auction",
+    "category": "memorabilia",
+    "maker": "Pokémon (The Pokémon Company)",
+    "title": "2015 Japanese XY Promo Art Academy Gourgeist, PSA 10",
+    "year_made": "2015",
+    "currency": "USD",
+    "price_with_premium": 840000,
+    "price_basis": "with_premium",
+    "vs_estimate": "no_estimate",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "estimate_note": "PreGrade and Sports Illustrated both give $840,000; PreGrade says its prices include the buyer's premium unless stated. Sports Illustrated also reports another PSA 10 copy at $884,500 on Goldin the same day. No estimate published.",
+    "bidding_notes": "No buyer named.",
+    "why_it_matters": "Two copies of the same contest card sold on two platforms on the same night, $44,500 apart. When identical items clear that close, the market has a price, not a guess.",
+    "featured": false,
+    "price_source": "press",
+    "confidence": "medium",
+    "sources": [
+      {
+        "url": "https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026",
+        "publisher": "PreGrade",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://www.si.com/collectibles/art-academy-cards-dominate-another-5-million-week-in-pokemon-sales",
+        "publisher": "Sports Illustrated",
+        "type": "press",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "fx_rate_to_usd": 1.0,
+    "fx_date": "2026-12-18",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 840000
+  },
+  {
+    "issue": 6,
+    "id": "2026-12-16-other-1977-topps-star-wars-psa-master-set",
+    "sale_date": "2026-12-16",
+    "house": "other",
+    "location": "Online",
+    "sale_name": "Goldin: Fall Pop Culture Elite",
+    "category": "memorabilia",
+    "maker": "Topps",
+    "title": "1977 Topps Star Wars 331-card PSA master set",
+    "year_made": "1977",
+    "currency": "USD",
+    "price_with_premium": 1250500,
+    "price_basis": "with_premium",
+    "vs_estimate": "no_estimate",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "estimate_note": "PreGrade and Sports Illustrated both give $1,250,500. PreGrade says its prices include the buyer's premium unless stated; no lot-level basis given. Sports Illustrated dates the sale 16 December; PreGrade says the auction closed early on 17 December. Pre-bidding opened at $100,000 (ICv2).",
+    "bidding_notes": "No buyer named.",
+    "why_it_matters": "A complete set of 1977 cards, each graded, sold for over $1.2 million, the top lot of an $11.5 million sale. Set collectors pay a premium for completeness, because assembling one again would take years.",
+    "featured": false,
+    "price_source": "press",
+    "confidence": "low",
+    "sources": [
+      {
+        "url": "https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026",
+        "publisher": "PreGrade",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://www.si.com/collectibles/art-academy-cards-dominate-another-5-million-week-in-pokemon-sales",
+        "publisher": "Sports Illustrated",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://icv2.com/articles/news/view/64000/goldin-headlines-2026-fall-pop-culture-elite-auction-1977-topps-star-wars-master-set-christopher-reeves-superman-costume",
+        "publisher": "ICv2",
+        "type": "press",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "fx_rate_to_usd": 1.0,
+    "fx_date": "2026-12-16",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 1250500
+  },
+  {
+    "issue": 6,
+    "sale_date": "2026-12-19",
+    "house": "other",
+    "location": "Mumbai",
+    "sale_name": "AstaGuru: Historic Masterpieces",
+    "category": "fine_art",
+    "currency": "INR",
+    "price_basis": "with_premium",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "price_source": "press",
+    "confidence": "medium",
+    "bidding_notes": "No buyer named in any source read.",
+    "id": "2026-12-19-other-raza-zamine",
+    "maker": "S.H. Raza",
+    "title": "Zamine",
+    "year_made": "1960",
+    "price_with_premium": 192900000,
+    "estimate_low": 60000000,
+    "estimate_high": 80000000,
+    "vs_estimate": "above",
+    "estimate_note": "The sources say the work 'realised' or 'fetched' this price and none states whether it includes the buyer's premium; recorded as the published price. The sale ran 19 to 21 December 2026 in Mumbai; the sources do not give the session for this lot. Estimate Rs 6 crore to Rs 8 crore per James Henri, citing AstaGuru's lot page; Business Today and PTI say only that it made more than three times its low estimate. Oil on canvas.",
+    "why_it_matters": "The top lot of India's biggest sale of the month, at more than three times its low estimate. Raza is the most traded modern Indian name, and his 1960s Paris canvases are the ones wealthy Indian buyers compete for.",
+    "featured": true,
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/luxury-market/story/rs171-50-crore-in-three-days-eight-world-records-inside-indias-booming-luxury-art-market-575075-2026-12-22",
+        "publisher": "Business Today",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://www.thehansindia.com/business/astaguru-auction-fetches-rs-17150-crore-from-73-artworks-registers-world-record-for-8-artists-1154487",
+        "publisher": "The Hans India (PTI)",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://indiaartreview.com/stories/astaguru-historic-masterpieces-auction-results/",
+        "publisher": "India Art Review",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://jameshenri.com/news/astaguru-historic-masterpieces-sale-makes-171-5-crore-with-eight-records/",
+        "publisher": "James Henri",
+        "type": "press",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "fx_rate_to_usd": 0.01083,
+    "fx_date": "2026-12-18",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 2089686
+  },
+  {
+    "issue": 6,
+    "sale_date": "2026-12-19",
+    "house": "other",
+    "location": "Mumbai",
+    "sale_name": "AstaGuru: Historic Masterpieces",
+    "category": "fine_art",
+    "currency": "INR",
+    "price_basis": "with_premium",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "price_source": "press",
+    "confidence": "medium",
+    "bidding_notes": "No buyer named in any source read.",
+    "id": "2026-12-19-other-bendre-mother-and-child",
+    "maker": "N.S. Bendre",
+    "title": "Mother and Child",
+    "year_made": "1983",
+    "price_with_premium": 179100000,
+    "estimate_low": 15000000,
+    "estimate_high": 20000000,
+    "vs_estimate": "above",
+    "estimate_note": "The sources say the work 'realised' or 'fetched' this price and none states whether it includes the buyer's premium; recorded as the published price. The sale ran 19 to 21 December 2026 in Mumbai; the sources do not give the session for this lot. Estimate per James Henri and StupidDope; StupidDope gives about $1.93 million.",
+    "why_it_matters": "Estimated at Rs 1.5 crore to Rs 2 crore, it sold for nearly nine times the top of the range and set Bendre's auction record. An estimate that wrong means either the house priced it to attract bidders or the market moved past it.",
+    "featured": true,
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/luxury-market/story/rs171-50-crore-in-three-days-eight-world-records-inside-indias-booming-luxury-art-market-575075-2026-12-22",
+        "publisher": "Business Today",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://www.thehansindia.com/business/astaguru-auction-fetches-rs-17150-crore-from-73-artworks-registers-world-record-for-8-artists-1154487",
+        "publisher": "The Hans India (PTI)",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://indiaartreview.com/stories/astaguru-historic-masterpieces-auction-results/",
+        "publisher": "India Art Review",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://jameshenri.com/news/astaguru-historic-masterpieces-sale-makes-171-5-crore-with-eight-records/",
+        "publisher": "James Henri",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://stupiddope.com/2026/12/record-no-7-of-2027-nine-times-its-estimate-a-mother-and-child-just-rewrote-bendres-ceiling-in-mumbai/",
+        "publisher": "StupidDope",
+        "type": "press",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "record": "Auction record for the artist, per AstaGuru as reported by PTI and Business Today.",
+    "fx_rate_to_usd": 0.01083,
+    "fx_date": "2026-12-18",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 1940190
+  },
+  {
+    "issue": 6,
+    "sale_date": "2026-12-19",
+    "house": "other",
+    "location": "Mumbai",
+    "sale_name": "AstaGuru: Historic Masterpieces",
+    "category": "fine_art",
+    "currency": "INR",
+    "price_basis": "with_premium",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "price_source": "press",
+    "confidence": "medium",
+    "bidding_notes": "No buyer named in any source read.",
+    "id": "2026-12-19-other-hore-father-and-child",
+    "maker": "Somnath Hore",
+    "title": "Father and Child (bronze)",
+    "year_made": "c. 1994",
+    "price_with_premium": 114700000,
+    "estimate_low": null,
+    "estimate_high": null,
+    "vs_estimate": "no_estimate",
+    "estimate_note": "The sources say the work 'realised' or 'fetched' this price and none states whether it includes the buyer's premium; recorded as the published price. The sale ran 19 to 21 December 2026 in Mumbai; the sources do not give the session for this lot.",
+    "why_it_matters": "A bronze by an artist known for small works on paper about famine, priced like a major painting. Records for sculptors from this generation widen the pool of Indian modern art that can carry eight-figure rupee prices.",
+    "featured": false,
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/luxury-market/story/rs171-50-crore-in-three-days-eight-world-records-inside-indias-booming-luxury-art-market-575075-2026-12-22",
+        "publisher": "Business Today",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://www.thehansindia.com/business/astaguru-auction-fetches-rs-17150-crore-from-73-artworks-registers-world-record-for-8-artists-1154487",
+        "publisher": "The Hans India (PTI)",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://indiaartreview.com/stories/astaguru-historic-masterpieces-auction-results/",
+        "publisher": "India Art Review",
+        "type": "press",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "record": "Auction record for the artist, per AstaGuru as reported by PTI and Business Today.",
+    "fx_rate_to_usd": 0.01083,
+    "fx_date": "2026-12-18",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 1242545
+  },
+  {
+    "issue": 6,
+    "sale_date": "2026-12-19",
+    "house": "other",
+    "location": "Mumbai",
+    "sale_name": "AstaGuru: Historic Masterpieces",
+    "category": "fine_art",
+    "currency": "INR",
+    "price_basis": "with_premium",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "price_source": "press",
+    "confidence": "medium",
+    "bidding_notes": "No buyer named in any source read.",
+    "id": "2026-12-19-other-husain-invocation-of-peace",
+    "maker": "M.F. Husain",
+    "title": "Invocation of Peace",
+    "year_made": "1969",
+    "price_with_premium": 112700000,
+    "estimate_low": null,
+    "estimate_high": null,
+    "vs_estimate": "no_estimate",
+    "estimate_note": "The sources say the work 'realised' or 'fetched' this price and none states whether it includes the buyer's premium; recorded as the published price. The sale ran 19 to 21 December 2026 in Mumbai; the sources do not give the session for this lot.",
+    "why_it_matters": "Husain is the most familiar name in Indian modern art, and a 1960s canvas above Rs 11 crore is solid but not a record. It anchors the sale rather than moving the market.",
+    "featured": false,
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/luxury-market/story/rs171-50-crore-in-three-days-eight-world-records-inside-indias-booming-luxury-art-market-575075-2026-12-22",
+        "publisher": "Business Today",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://www.thehansindia.com/business/astaguru-auction-fetches-rs-17150-crore-from-73-artworks-registers-world-record-for-8-artists-1154487",
+        "publisher": "The Hans India (PTI)",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://jameshenri.com/news/astaguru-historic-masterpieces-sale-makes-171-5-crore-with-eight-records/",
+        "publisher": "James Henri",
+        "type": "press",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "fx_rate_to_usd": 0.01083,
+    "fx_date": "2026-12-18",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 1220879
+  },
+  {
+    "issue": 6,
+    "sale_date": "2026-12-19",
+    "house": "other",
+    "location": "Mumbai",
+    "sale_name": "AstaGuru: Historic Masterpieces",
+    "category": "fine_art",
+    "currency": "INR",
+    "price_basis": "with_premium",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "price_source": "press",
+    "confidence": "medium",
+    "bidding_notes": "No buyer named in any source read.",
+    "id": "2026-12-19-other-souza-landscape-with-church",
+    "maker": "F.N. Souza",
+    "title": "Landscape With Church",
+    "year_made": "1962",
+    "price_with_premium": 104700000,
+    "estimate_low": null,
+    "estimate_high": null,
+    "vs_estimate": "no_estimate",
+    "estimate_note": "The sources say the work 'realised' or 'fetched' this price and none states whether it includes the buyer's premium; recorded as the published price. The sale ran 19 to 21 December 2026 in Mumbai; the sources do not give the session for this lot.",
+    "why_it_matters": "Souza's 1960s London work is a staple of Indian evening sales. Above Rs 10 crore keeps him in the top tier, with no record and no surprise.",
+    "featured": false,
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/luxury-market/story/rs171-50-crore-in-three-days-eight-world-records-inside-indias-booming-luxury-art-market-575075-2026-12-22",
+        "publisher": "Business Today",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://www.thehansindia.com/business/astaguru-auction-fetches-rs-17150-crore-from-73-artworks-registers-world-record-for-8-artists-1154487",
+        "publisher": "The Hans India (PTI)",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://jameshenri.com/news/astaguru-historic-masterpieces-sale-makes-171-5-crore-with-eight-records/",
+        "publisher": "James Henri",
+        "type": "press",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "fx_rate_to_usd": 0.01083,
+    "fx_date": "2026-12-18",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 1134215
+  },
+  {
+    "issue": 6,
+    "sale_date": "2026-12-19",
+    "house": "other",
+    "location": "Mumbai",
+    "sale_name": "AstaGuru: Historic Masterpieces",
+    "category": "fine_art",
+    "currency": "INR",
+    "price_basis": "with_premium",
+    "guarantee": "unknown",
+    "buyer_status": "anonymous",
+    "buyer_name": null,
+    "buyer_attribution": null,
+    "price_source": "press",
+    "confidence": "medium",
+    "bidding_notes": "No buyer named in any source read.",
+    "id": "2026-12-19-other-bhattacharjee-family-of-man",
+    "maker": "Bikash Bhattacharjee",
+    "title": "The Family of Man",
+    "year_made": "1970",
+    "price_with_premium": 71500000,
+    "estimate_low": 6000000,
+    "estimate_high": 8000000,
+    "vs_estimate": "above",
+    "estimate_note": "The sources say the work 'realised' or 'fetched' this price and none states whether it includes the buyer's premium; recorded as the published price. The sale ran 19 to 21 December 2026 in Mumbai; the sources do not give the session for this lot. Estimate per James Henri. India Art Review cites HENI at $794,500.",
+    "why_it_matters": "An artist record, 83% above his previous best, at about nine times the top estimate. Under $1 million, but the kind of jump that reprices an artist's whole market overnight.",
+    "featured": false,
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/luxury-market/story/rs171-50-crore-in-three-days-eight-world-records-inside-indias-booming-luxury-art-market-575075-2026-12-22",
+        "publisher": "Business Today",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://www.thehansindia.com/business/astaguru-auction-fetches-rs-17150-crore-from-73-artworks-registers-world-record-for-8-artists-1154487",
+        "publisher": "The Hans India (PTI)",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://indiaartreview.com/stories/astaguru-historic-masterpieces-auction-results/",
+        "publisher": "India Art Review",
+        "type": "press",
+        "accessed": "2026-12-27"
+      },
+      {
+        "url": "https://jameshenri.com/news/astaguru-historic-masterpieces-sale-makes-171-5-crore-with-eight-records/",
+        "publisher": "James Henri",
+        "type": "press",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "record": "Auction record for the artist, 83% above the previous record, per India Art Review.",
+    "fx_rate_to_usd": 0.01083,
+    "fx_date": "2026-12-18",
+    "fx_source": "ECB reference rate via Frankfurter",
+    "price_usd": 774560
   }
 ]
