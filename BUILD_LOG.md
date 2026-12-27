@@ -762,3 +762,34 @@ The scheduled task ran on Sunday 20 December at 8:37 AM ET; nobody was in the co
 - Heritage's release gives no estimates, so every row is `no_estimate`.
 
 **Elapsed time:** about 40 minutes.
+
+## Session 20: scheduled run, Issue 6 (27 Dec 2026)
+
+The scheduled task ran on Sunday 27 December at 8:37 AM ET; nobody was in the conversation. Verification, research and build by Claude.
+
+| Step | Result |
+|---|---|
+| Set up | Both repos reachable. Read the README, schema, validator, Issue 5 and the dataset. No issue pull request open. Branch `issue/006` |
+| Window | 20 to 26 December 2026, plus late results from 16 to 21 December that came out after Issue 5 was drafted |
+| Perplexity research | Missing: no `research/2026-12-27.done` (or any marker from the last 7 days) in `ryanbwatt/art-moves-research` at run time. The newest marker is `research/2026-12-13.done`, already used for Issue 4. 0 leads received, 0 verified, 0 dropped |
+| Own research | Full research by Claude. Christmas week had no major sale that could be confirmed. Ten rows from late results: Heritage's Jordan Game Jersey card (Reuters via CP24, Sports Illustrated), Fanatics Collect's Pikamania Pikachu and Gourgeist and Goldin's Star Wars master set (PreGrade, Sports Illustrated), and six lots from AstaGuru's Historic Masterpieces sale in Mumbai (Business Today, PTI via The Hans India, India Art Review, James Henri, StupidDope) |
+| Recheck of earlier anonymous rows | One search for a newly named buyer of the Turner from Issue 4; none found. Spot check, not every row |
+| Scripts | `fx.py` (10 rows filled; INR rates from the ECB via Frankfurter), `validate.py` (127 rows, 0 failing; the existing warning on the Diana dress buyer link), `build.py` (`site/006.html`, home page leads with Issue 6), `newsletter.py` (`email/006.html`, `email/006.txt`). Nothing sent |
+
+**Decisions:**
+
+- AstaGuru prices recorded as `with_premium` at medium confidence, following the Heritage precedent in Issue 5: every source says "realised" or "fetched" and none states the basis. Noted on each row. AstaGuru is recorded as house `other`; INR is a new currency in the data.
+- AstaGuru lots dated 19 December, the first day of a 19 to 21 December sale; no source gives the session. PTI gives 19 to 20 December; the other sources give 19 to 21.
+- Bhattacharjee's Family of Man kept as a row below the $1 million fine art line under the record override.
+- Pikamania Pikachu and the Star Wars master set were prose-only in Issue 5 on one trade site; Sports Illustrated now confirms both figures, so both are rows. Star Wars set at low confidence (no lot-level basis).
+- Jordan card's prior record is disputed between sources (which copy, April 2026 or October 2025); both are noted on the row.
+- In prose only, not rows: Goldin's Gourgeist at $884,500 (one source); other Heritage lots from the same night (one source).
+- No images: no openly licensed image of the exact lots was found.
+
+**Failures and limits:**
+
+- Perplexity research file missing, as above.
+- Artdaily (Koller), CNBC, ThePrint and Sports Collectors Daily refused the fetch tool. Koller's Monet pastel stays out for a second week.
+- No house results page was read for any row; every price rests on press.
+
+**Elapsed time:** about 45 minutes.
