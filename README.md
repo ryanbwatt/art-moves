@@ -4,7 +4,7 @@ A free weekly brief on notable auction sales in art and luxury: who bought, what
 
 It is written for readers who know finance and are new to the art market.
 
-How it is made: Perplexity researches the week's sales into a separate public research repo, [`ryanbwatt/art-moves-research`](https://github.com/ryanbwatt/art-moves-research). Claude checks those leads against pages it opens itself, adds rows and drafts the issue. `scripts/validate.py` checks every row, and the weekly run merges its own issue pull request only when validation and the other checks pass (see Weekly run below). I set the rules, the sources and the checks; every other change is merged by me.
+How it is made: Claude researches the week's sales, confirms every figure on a page it has opened, adds rows and drafts the issue. `scripts/validate.py` checks every row, and the weekly run merges its own issue pull request only when validation and the other checks pass (see Weekly run below). I set the rules, the sources and the checks; every other change is merged by me.
 
 Figures are reported as the cited sources published them. They are not guaranteed to be accurate.
 
@@ -45,14 +45,15 @@ A link ending in `?via=name`, such as `art-moves.pages.dev/002?via=email`, is re
 
 ## Weekly run
 
-Two scheduled tasks, since Issue 4:
+One scheduled task:
 
 | When (Sundays, Eastern) | Task | What it does |
 |---|---|---|
-| About 7:00 AM | Perplexity | Researches the week's sales and commits `research/YYYY-MM-DD.json`, then an empty `research/YYYY-MM-DD.done`, to `ryanbwatt/art-moves-research` |
-| 8:37 AM | Claude | Reads that file, re-checks each lead against pages it opens itself, adds rows, drafts the issue, runs the four scripts, opens a pull request from `issue/NNN`, and merges it when validation and the other checks pass |
+| 8:37 AM | Claude | Searches a fixed list of auction houses and categories, confirms each lead on a page it opens itself, adds rows, drafts the issue, runs the four scripts, opens a pull request from `issue/NNN`, and merges it when validation and the other checks pass |
 
-Neither task sends the email. The saved scheduled tasks are what run; this section describes them.
+The task does not send the email. The saved scheduled task is what runs; this section describes it.
+
+Perplexity supplied the leads for Issue 4 through `ryanbwatt/art-moves-research`. No file arrived for Issues 5 and 6, and the weekly run stopped using that repo on 1 January 2027.
 
 `WEEKLY_RUN.md` is the instruction set of the earlier Perplexity automation that researched, drafted and merged Issues 2 and 3 on its own. It is retired and kept for the record; its sourcing, buyer, image and voice rules still describe how an issue is made.
 
