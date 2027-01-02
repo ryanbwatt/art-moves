@@ -50,7 +50,7 @@ Every issue asks three questions:
 
 ## How it is made
 
-Each Sunday an automated run in Perplexity Computer researches the week's results, adds them to the dataset, checks the numbers, writes the issue and publishes it once the checks pass. A human editor reads every issue after it goes out, and anything wrong is fixed with a dated correction at the foot of the issue. Code, data and text are kept under version control, so every change is on the record.
+Each Sunday an automated run by Claude, an AI model made by Anthropic, researches the week's results, confirms each figure on a page it has opened, adds them to the dataset, writes the issue and publishes it once the checks pass. Perplexity supplied research for earlier issues, most recently Issue 4. A human editor reads every issue after it goes out, and anything wrong is fixed with a dated correction at the foot of the issue. Code, data and text are kept under version control, so every change is on the record.
 
 ## Sunday email
 
